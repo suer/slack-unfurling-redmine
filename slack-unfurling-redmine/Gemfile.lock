@@ -27,13 +27,13 @@ GEM
     net-protocol (0.4.0)
       timeout
     prism (2.1.0)
-    public_suffix (7.0.5)
+    public_suffix (7.1.0)
     rexml (3.4.4)
     timeout (0.6.1)
     uri (1.1.2)
-    webmock (3.39.0)
+    webmock (4.0.0)
       addressable (>= 2.8.0)
-      crack (>= 0.3.2)
+      crack (>= 0.4.6)
       hashdiff (>= 0.4.0, < 2.0.0)
 
 PLATFORMS
